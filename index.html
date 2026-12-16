@@ -15,62 +15,46 @@
 <body>
   <div class="card">
     <h1>ClearScan — Privacy Policy</h1>
-    <p class="muted">Effective Date: December 16, 2026 &bull; Package: <code>com.burakkoz.clearscan</code></p>
-    <p>ClearScan is an offline-first Android document and PDF scanner built with privacy as its core principle. All document scanning, image enhancement, ID card A4 stitching, book spread splitting, on-device OCR text recognition, Word (.docx) export, business card &amp; receipt parsing, handwritten signing, text/date stamping, custom security watermarks, AES PDF encryption, text-to-speech Read Aloud, wireless printing, and local ZIP backups run 100% on your device.</p>
+    <p class="muted">December 16, 2026 &bull; <code>com.burakkoz.clearscan</code></p>
+    <p>ClearScan scans documents and recognizes text on your Android device. You can use the app without creating a ClearScan account. ClearScan has no advertising service or developer-operated cloud library.</p>
 
-    <h2>1. Information We Do Not Collect</h2>
-    <ul>
-      <li>No user account, sign-up, or email login is required.</li>
-      <li>No scanned documents, images, OCR text, contacts, receipts, signatures, or PDFs are ever uploaded to our servers (we operate no cloud servers).</li>
-      <li>No third-party advertising SDKs, behavioral trackers, or analytics SDKs are embedded in ClearScan.</li>
-    </ul>
+    <h2>Document storage and access</h2>
+    <p>ClearScan keeps imported images, document pages, extracted text, signatures and settings in app storage. The scanner uses the camera through Google Play services. On Android 7–9 the app requests storage permission when saving to Downloads. When you enable a lock, Android verifies your device credentials or biometrics. ClearScan does not receive your PIN or fingerprint. The vault controls access within the app and does not separately encrypt the stored images.</p>
 
-    <h2>2. On-Device Processing, Permissions &amp; Google Play Services</h2>
-    <ul>
-      <li><strong>On-Device Scanning &amp; OCR:</strong> Document scanning and OCR text recognition run locally on your device using Google Play Services ML Kit. ClearScan does not request the raw <code>CAMERA</code> permission.</li>
-      <li><strong>Share-To &amp; Home Screen Widget:</strong> When you share images or PDFs into ClearScan or scan via the app shortcut/home widget, files are imported strictly into your local device storage.</li>
-      <li><strong>Biometric/PIN Vault Lock:</strong> Folder and app lock protection uses Android's system <code>BiometricPrompt</code> API; ClearScan never accesses or stores your fingerprint or PIN credentials.</li>
-      <li><strong>Business Card Contacts:</strong> Parsed business card details are only passed to your device's Contacts app via an explicit Android system intent when you tap "Save to Contacts".</li>
-    </ul>
+    <h2>Google services</h2>
+    <p>Google ML Kit processes images and text locally without sending that content to Google for recognition. Google Play services may download models or updates. For diagnostics and usage analysis, ML Kit sends technical data to Google over HTTPS. This includes device and installation identifiers, device and app information, performance and usage metrics, configuration details, input and output sizes, events and error codes. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosures</a> and the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+    <p>Google Play handles optional purchases where available and in-app reviews. The app stores whether Pro features are available. ClearScan does not receive payment card details.</p>
 
-    <h2>3. In-App Purchases</h2>
-    <p>The optional one-time <strong>ClearScan Lifetime Pro</strong> unlock (<code>clearscan_pro_lifetime</code>) is processed directly by Google Play Billing. ClearScan does not collect, process, or store your payment card or billing details.</p>
+    <h2>Services you choose</h2>
+    <p>Read Aloud passes text to the selected speech engine, which may use an internet connection. Sharing, copying, printing, saving a contact or exporting a file sends the selected content to the relevant app, clipboard or service. A storage provider you select may sync files online.</p>
 
-    <h2>4. Data Storage &amp; Deletion</h2>
-    <p>All documents, signatures, and preferences are stored strictly inside your device's local app storage. Android cloud backup and device-to-device auto-transfer are disabled via manifest backup rules. Deleting a document permanently removes its files from your device. You may optionally export a local ZIP archive of your library to storage you choose.</p>
+    <h2>Backups and deletion</h2>
+    <p>ClearScan disables automatic Android backups in its settings. Manual ZIP backups include unencrypted copies of the library, including vault documents, recognized text and signatures. Keep these files in a private location. Deleting a document removes its entry and associated pages from the library. Files in app storage remain until you delete them, clear app data or uninstall the app. Temporary copies may remain in the cache until it is cleared. Google manages the retention of technical data under its privacy policy. Exported copies, backups and files held by other apps must be deleted separately.</p>
 
-    <h2>5. Contact</h2>
-    <p>For privacy questions or support, contact: <a href="mailto:burakkoz@gmail.com">burakkoz@gmail.com</a>.</p>
+    <h2>Contact</h2>
+    <p>For privacy questions or support, email <a href="mailto:burakkoz@gmail.com">burakkoz@gmail.com</a>.</p>
   </div>
 
   <div class="card" lang="tr">
     <h1>ClearScan — Gizlilik Politikası</h1>
-    <p class="muted">Yürürlük Tarihi: 16 Aralık 2026 &bull; Paket: <code>com.burakkoz.clearscan</code></p>
-    <p>ClearScan, gizlilik odaklı %100 çevrimdışı çalışan bir Android belge ve PDF tarayıcıdır. Tüm belge tarama, görüntü filtreleme, kimlik A4 birleştirme, çift sayfa kitap bölme, cihaz içi OCR metin tanıma, Word (.docx) dışa aktarma, kartvizit &amp; fiş ayrıştırma, el yazısı imza, metin/tarih damgası, özel güvenlik filigranı, AES PDF şifreleme, sesli okuma (TTS), kablosuz yazdırma ve yerel ZIP yedekleme işlemleri tamamen cihazınızda gerçekleştirilir.</p>
+    <p class="muted">16 Aralık 2026 &bull; <code>com.burakkoz.clearscan</code></p>
+    <p>ClearScan, belgeleri Android cihazınızda tarar ve metni cihazda tanır. ClearScan hesabı açmanız gerekmez. Uygulamada reklam hizmeti veya geliştiricinin yönettiği bir bulut arşivi yoktur.</p>
 
-    <h2>1. Toplamadığımız Veriler</h2>
-    <ul>
-      <li>Hesap oluşturma, kayıt veya e-posta girişi gerekmez.</li>
-      <li>Taranan belgeler, görseller, OCR metinleri, kartvizitler, fişler, imzalar ve PDF'ler hiçbir harici sunucuya yüklenmez (bulut sunucumuz bulunmamaktadır).</li>
-      <li>Uygulama içinde reklam SDK'sı, davranışsal takipçi veya analiz izleyicisi yer almaz.</li>
-    </ul>
+    <h2>Belgelerin saklanması ve erişim</h2>
+    <p>ClearScan, içe aktarılan görselleri, belge sayfalarını, tanınan metni, imzaları ve ayarları uygulama alanında saklar. Tarayıcı kamerayı Google Play Hizmetleri üzerinden kullanır. Android 7–9 sürümlerinde İndirilenler klasörüne kaydederken depolama izni istenir. Kilidi etkinleştirirseniz cihaz parolanızı veya biyometrik bilgilerinizi Android doğrular. ClearScan PIN veya parmak izinizi almaz. Kasa, uygulama içindeki erişimi sınırlar. Saklanan görselleri ayrıca şifrelemez.</p>
 
-    <h2>2. Cihaz İçi İşleme, İzinler ve Google Play Hizmetleri</h2>
-    <ul>
-      <li><strong>Cihaz İçi Tarama ve OCR:</strong> Belge tarama ve metin tanıma işlemleri Google Play Hizmetleri ML Kit aracılığıyla cihaz üzerinde çalışır. Uygulama doğrudan <code>CAMERA</code> izni talep etmez.</li>
-      <li><strong>Paylaşım Aktarımı ve Widget:</strong> Diğer uygulamalardan ClearScan'e paylaşılan görsel/PDF'ler ve widget/kısayol taramaları yalnızca cihazınızdaki yerel depolamaya kaydedilir.</li>
-      <li><strong>Biyometrik / PIN Kasa Kilidi:</strong> Gizli Kasa koruması Android sistem <code>BiometricPrompt</code> API'sini kullanır; parmak izi veya PIN bilgilerinize asla erişilmez ve saklanmaz.</li>
-      <li><strong>Kartvizit Rehber Kaydı:</strong> Ayrıştırılan iletişim bilgileri yalnızca siz "Rehbere Kaydet" dediğinizde Android sistem niyetiyle cihazınızın Rehber uygulamasına aktarılır.</li>
-    </ul>
+    <h2>Google hizmetleri</h2>
+    <p>Google ML Kit görüntüleri ve metinleri tanıma amacıyla Google’a göndermeden cihazda işler. Google Play Hizmetleri model veya güncelleme indirebilir. ML Kit tanılama ve kullanım analizi için Google’a HTTPS üzerinden cihaz ve kurulum tanımlayıcıları, cihaz ve uygulama bilgileri, performans ve kullanım ölçümleri, yapılandırma bilgileri, girdi ve çıktı boyutları, işlem türleri ve hata kodları gönderir. Ayrıntılar için <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit veri açıklamasına</a> ve <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası’na</a> bakabilirsiniz.</p>
+    <p>Desteklenen bölgelerde isteğe bağlı satın alımları ve uygulama içi değerlendirmeleri Google Play işler. Uygulama, Pro özelliklerinin etkin olup olmadığını saklar. ClearScan, ödeme kartı bilgilerinizi almaz.</p>
 
-    <h2>3. Uygulama İçi Satın Alımlar</h2>
-    <p>İsteğe bağlı tek seferlik <strong>ClearScan Ömür Boyu Pro</strong> (<code>clearscan_pro_lifetime</code>) satın alımları yalnızca Google Play Faturalandırma sistemi üzerinden işlenir. ClearScan ödeme veya kart bilgilerinizi toplamaz ve saklamaz.</p>
+    <h2>Seçtiğiniz hizmetler</h2>
+    <p>Sesli okuma, metni seçili konuşma motoruna iletir. Bu motor internet kullanabilir. Paylaşma, kopyalama, yazdırma, rehbere kaydetme veya dışa aktarma sırasında seçtiğiniz içerik ilgili uygulamaya, panoya ya da hizmete iletilir. Seçtiğiniz depolama hizmeti dosyaları çevrimiçi olarak eşitleyebilir.</p>
 
-    <h2>4. Veri Saklama ve Silme</h2>
-    <p>Tüm belgeler ve ayarlar yalnızca cihazınızın yerel depolama alanında tutulur. Bulut otomatik yedeklemesi Android yedekleme kurallarıyla devre dışı bırakılmıştır. Bir belgeyi sildiğinizde tüm dosyalar cihazdan kalıcı olarak silinir; isterseniz kitaplığınızı yerel ZIP arşivi olarak dışa aktarabilirsiniz.</p>
+    <h2>Yedekler ve silme</h2>
+    <p>ClearScan otomatik Android yedeklemesini uygulama ayarlarında devre dışı bırakır. Elle oluşturulan ZIP arşivleri, kasadaki belgeler, tanınan metin ve imzalar dahil tüm kitaplığın şifresiz kopyasını içerir. Bu dosyaları özel bir konumda saklayın. Bir belgeyi sildiğinizde kaydı ve ilişkili sayfaları kitaplıktan kaldırılır. Uygulama alanındaki dosyalar siz onları silene, uygulama verilerini temizleyene veya uygulamayı kaldırana kadar saklanır. Geçici kopyalar önbellek temizlenene kadar kalabilir. Google, teknik verilerin saklama süresini kendi gizlilik politikasına göre yönetir. Dışa aktarılan kopyalar, yedekler ve başka uygulamalarda tutulan dosyalar ayrıca silinmelidir.</p>
 
-    <h2>5. İletişim</h2>
-    <p>Gizlilik ile ilgili sorularınız ve destek için: <a href="mailto:burakkoz@gmail.com">burakkoz@gmail.com</a>.</p>
+    <h2>İletişim</h2>
+    <p>Gizlilik soruları veya destek için <a href="mailto:burakkoz@gmail.com">burakkoz@gmail.com</a> adresine yazabilirsiniz.</p>
   </div>
 </body>
 </html>
