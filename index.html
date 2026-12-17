@@ -15,11 +15,11 @@
 <body>
   <div class="card">
     <h1>ClearScan — Privacy Policy</h1>
-    <p class="muted">December 16, 2026 &bull; <code>com.burakkoz.clearscan</code></p>
+    <p class="muted">December 17, 2026 &bull; <code>com.burakkoz.clearscan</code></p>
     <p>ClearScan scans documents and recognizes text on your Android device. You can use the app without creating a ClearScan account. ClearScan has no advertising service or developer-operated cloud library.</p>
 
     <h2>Document storage and access</h2>
-    <p>ClearScan keeps imported images, document pages, extracted text, signatures and settings in app storage. The scanner uses the camera through Google Play services. On Android 7–9 the app requests storage permission when saving to Downloads. When you enable a lock, Android verifies your device credentials or biometrics. ClearScan does not receive your PIN or fingerprint. The vault controls access within the app and does not separately encrypt the stored images.</p>
+    <p>ClearScan keeps imported images, document pages, extracted text, page annotations, signatures and settings in app storage. The scanner uses the camera through Google Play services. On Android 7–9 the app requests storage permission when saving to Downloads. When you enable a lock, Android verifies your device credentials or biometrics. ClearScan does not receive your PIN or fingerprint. The vault controls access within the app and does not separately encrypt the stored page images in app-private storage. By default, ClearScan also protects the app window (<code>FLAG_SECURE</code>) to hide document thumbnails from Recents and block system screenshots; you can adjust this behavior in Settings.</p>
 
     <h2>Google services</h2>
     <p>Google ML Kit processes images and text locally without sending that content to Google for recognition. Google Play services may download models or updates. For diagnostics and usage analysis, ML Kit sends technical data to Google over HTTPS. This includes device and installation identifiers, device and app information, performance and usage metrics, configuration details, input and output sizes, events and error codes. See <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosures</a> and the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
@@ -29,7 +29,7 @@
     <p>Read Aloud passes text to the selected speech engine, which may use an internet connection. Sharing, copying, printing, saving a contact or exporting a file sends the selected content to the relevant app, clipboard or service. A storage provider you select may sync files online.</p>
 
     <h2>Backups and deletion</h2>
-    <p>ClearScan disables automatic Android backups in its settings. Manual ZIP backups include unencrypted copies of the library, including vault documents, recognized text and signatures. Keep these files in a private location. Deleting a document removes its entry and associated pages from the library. Files in app storage remain until you delete them, clear app data or uninstall the app. Temporary copies may remain in the cache until it is cleared. Google manages the retention of technical data under its privacy policy. Exported copies, backups and files held by other apps must be deleted separately.</p>
+    <p>ClearScan disables automatic Android backups in its settings. Manual vault backups are password-encrypted using PBKDF2-HMAC-SHA256 and AES-256-GCM before being saved, including vault documents, recognized text, annotations and signatures; forgotten backup passwords cannot be recovered. Legacy unencrypted ZIP backups can still be restored after your explicit confirmation. Deleting a document removes its entry and associated pages from the library. Files in app storage remain until you delete them, clear app data or uninstall the app. Temporary print copies are deleted when printing finishes, and temporary share or export cache files are pruned automatically and cleared on app startup. Google manages the retention of technical data under its privacy policy. Exported copies, backups and files held by other apps must be deleted separately.</p>
 
     <h2>Contact</h2>
     <p>For privacy questions or support, email <a href="mailto:burakkoz@gmail.com">burakkoz@gmail.com</a>.</p>
@@ -37,11 +37,11 @@
 
   <div class="card" lang="tr">
     <h1>ClearScan — Gizlilik Politikası</h1>
-    <p class="muted">16 Aralık 2026 &bull; <code>com.burakkoz.clearscan</code></p>
+    <p class="muted">17 Aralık 2026 &bull; <code>com.burakkoz.clearscan</code></p>
     <p>ClearScan, belgeleri Android cihazınızda tarar ve metni cihazda tanır. ClearScan hesabı açmanız gerekmez. Uygulamada reklam hizmeti veya geliştiricinin yönettiği bir bulut arşivi yoktur.</p>
 
     <h2>Belgelerin saklanması ve erişim</h2>
-    <p>ClearScan, içe aktarılan görselleri, belge sayfalarını, tanınan metni, imzaları ve ayarları uygulama alanında saklar. Tarayıcı kamerayı Google Play Hizmetleri üzerinden kullanır. Android 7–9 sürümlerinde İndirilenler klasörüne kaydederken depolama izni istenir. Kilidi etkinleştirirseniz cihaz parolanızı veya biyometrik bilgilerinizi Android doğrular. ClearScan PIN veya parmak izinizi almaz. Kasa, uygulama içindeki erişimi sınırlar. Saklanan görselleri ayrıca şifrelemez.</p>
+    <p>ClearScan, içe aktarılan görselleri, belge sayfalarını, tanınan metni, sayfa notlarını, imzaları ve ayarları uygulama alanında saklar. Tarayıcı kamerayı Google Play Hizmetleri üzerinden kullanır. Android 7–9 sürümlerinde İndirilenler klasörüne kaydederken depolama izni istenir. Kilidi etkinleştirirseniz cihaz parolanızı veya biyometrik bilgilerinizi Android doğrular. ClearScan PIN veya parmak izinizi almaz. Kasa, uygulama içindeki erişimi sınırlar; uygulama içi özel depolamadaki sayfa görsellerini ayrıca şifrelemez. Varsayılan olarak ClearScan, belgelerin Son Kullanılanlar ekranında görünmesini ve sistem ekran görüntüsü alınmasını engellemek için pencere gizliliğini (<code>FLAG_SECURE</code>) etkinleştirir; bu ayarı Ayarlar ekranından yönetebilirsiniz.</p>
 
     <h2>Google hizmetleri</h2>
     <p>Google ML Kit görüntüleri ve metinleri tanıma amacıyla Google’a göndermeden cihazda işler. Google Play Hizmetleri model veya güncelleme indirebilir. ML Kit tanılama ve kullanım analizi için Google’a HTTPS üzerinden cihaz ve kurulum tanımlayıcıları, cihaz ve uygulama bilgileri, performans ve kullanım ölçümleri, yapılandırma bilgileri, girdi ve çıktı boyutları, işlem türleri ve hata kodları gönderir. Ayrıntılar için <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit veri açıklamasına</a> ve <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası’na</a> bakabilirsiniz.</p>
@@ -51,7 +51,7 @@
     <p>Sesli okuma, metni seçili konuşma motoruna iletir. Bu motor internet kullanabilir. Paylaşma, kopyalama, yazdırma, rehbere kaydetme veya dışa aktarma sırasında seçtiğiniz içerik ilgili uygulamaya, panoya ya da hizmete iletilir. Seçtiğiniz depolama hizmeti dosyaları çevrimiçi olarak eşitleyebilir.</p>
 
     <h2>Yedekler ve silme</h2>
-    <p>ClearScan otomatik Android yedeklemesini uygulama ayarlarında devre dışı bırakır. Elle oluşturulan ZIP arşivleri, kasadaki belgeler, tanınan metin ve imzalar dahil tüm kitaplığın şifresiz kopyasını içerir. Bu dosyaları özel bir konumda saklayın. Bir belgeyi sildiğinizde kaydı ve ilişkili sayfaları kitaplıktan kaldırılır. Uygulama alanındaki dosyalar siz onları silene, uygulama verilerini temizleyene veya uygulamayı kaldırana kadar saklanır. Geçici kopyalar önbellek temizlenene kadar kalabilir. Google, teknik verilerin saklama süresini kendi gizlilik politikasına göre yönetir. Dışa aktarılan kopyalar, yedekler ve başka uygulamalarda tutulan dosyalar ayrıca silinmelidir.</p>
+    <p>ClearScan otomatik Android yedeklemesini uygulama ayarlarında devre dışı bırakır. Elle oluşturulan kasa yedekleri kaydedilmeden önce PBKDF2-HMAC-SHA256 ve AES-256-GCM ile parolalı olarak şifrelenir; bu yedekler kasadaki belgeleri, tanınan metni, sayfa notlarını ve imzaları içerir ve unutulan parolalar kurtarılamaz. Eski şifresiz ZIP yedekleri ise yalnızca açık onayınızla geri yüklenebilir. Bir belgeyi sildiğinizde kaydı ve ilişkili sayfaları kitaplıktan kaldırılır. Uygulama alanındaki dosyalar siz onları silene, uygulama verilerini temizleyene veya uygulamayı kaldırana kadar saklanır. Geçici yazdırma kopyaları yazdırma tamamlandığında silinir; geçici paylaşım ve dışa aktarma önbellek dosyaları otomatik olarak ve uygulama başlangıcında temizlenir. Google, teknik verilerin saklama süresini kendi gizlilik politikasına göre yönetir. Dışa aktarılan kopyalar, yedekler ve başka uygulamalarda tutulan dosyalar ayrıca silinmelidir.</p>
 
     <h2>İletişim</h2>
     <p>Gizlilik soruları veya destek için <a href="mailto:burakkoz@gmail.com">burakkoz@gmail.com</a> adresine yazabilirsiniz.</p>
